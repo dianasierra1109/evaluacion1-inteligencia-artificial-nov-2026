@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App Web con IA - UNETI</title>
+    <!-- ENLACE A LA HOJA DE ESTILOS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="chat-container">
+        <!-- ENCABEZADO -->
+        <header class="chat-header">
+            <div class="header-info">
+                <h1>Aplicación WEB con IA</h1>
+                <p>Universidad Experimental de las Telecomunicaciones e Informática (UNETI) / Unidad Curricular:
+                    Inteligencia Artificial</p>
+                <span class="badge">PNF Ingeniería en Informática</span>
+            </div>
+        </header>
+
+        <!-- AREA DE VISUALIZACION DE RESPUESTAS -->
+        <main class="chat-messages" id="chat-messages">
+            <div class="message bot-message">
+                <div class="message-content">
+                    Hola. Soy el sistema de respuestas automáticas. ¿En qué puedo ayudarte hoy?
+                </div>
+                <span class="message-time">Sistema listo</span>
+            </div>
+        </main>
+
+        <!-- FORMULARIO DE ENTRADA DE TEXTO PROMPT -->
+        <footer class="chat-input-area">
+            <form id="chat-form">
+                <input type="text" id="user-input" placeholder="Escribe tu consulta aquí..." autocomplete="off"
+                    required>
+                <button type="submit" id="send-btn">Enviar</button>
+            </form>
+        </footer>
+
+        <!-- PIE DE PAGINA -->
+        <div class="credits">
+            Desarrollado por: <strong>Ana Contreras</strong> y <strong>Diana Sierra</strong> estudiantes del 4to.
+            Trayecto - Noviembre 2026
+        </div>
+    </div>
+
+    <!-- ENLACE AL ARCHIVO DE JAVASCRIPT -->
+    <script src="app.js"></script>
+</body>
+
+</html>
